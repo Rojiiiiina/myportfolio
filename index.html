@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Rojina | Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=VT323:wght@400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="scanlines" aria-hidden="true"></div>
+
+  <!-- NAVBAR -->
+  <nav>
+    <div class="logo">✦ ROJ.EXE</div>
+    <ul>
+      <li><a href="#about">[ about ]</a></li>
+      <li><a href="#skills">[ skills ]</a></li>
+      <li><a href="#projects">[ projects ]</a></li>
+      <li><a href="#contact">[ contact ]</a></li>
+    </ul>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero">
+    <p class="hero-eyebrow">▶ PLAYER ONE HAS ENTERED THE GAME</p>
+    <h1>Hi, I'm <span class="name-highlight">Rojina</span></h1>
+    <p class="hero-sub">Backend & AI Engineer · Kathmandu, Nepal</p>
+    <p class="hero-quote">"Building systems. Chasing stars. ✦"</p>
+    <div class="hero-btns">
+      <a href="#projects" class="btn">▶ View Projects</a>
+      <a href="#contact" class="btn-outline">✉ Say Hello</a>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about">
+    <div class="section-label">// ABOUT_ME.txt</div>
+    <h2>About Me</h2>
+    <div class="about-box">
+        <img src="profile.jpg" alt="Rojina" class="my-photo" />
+      <p>
+        I'm a Computing graduate on a journey into Backend & AI Engineering.
+        I love building APIs, exploring LLMs, and connecting technology to real-world problems.
+      </p>
+      <p>
+        Outside of code, I find myself endlessly fascinated by the cosmos —
+        black holes, the fabric of spacetime, the sheer scale of it all. 🌌
+      </p>
+      <p class="status-bar">
+        <span class="status-dot"></span> Currently: learning FastAPI · PostgreSQL · Docker
+      </p>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section id="skills">
+    <div class="section-label">// SKILLS.json</div>
+    <h2>Skills</h2>
+    <div class="skills-grid">
+      <div class="skill-card"><span>🐍</span><span>Python</span></div>
+      <div class="skill-card"><span>⚡</span><span>FastAPI</span></div>
+      <div class="skill-card"><span>🗄️</span><span>PostgreSQL</span></div>
+      <div class="skill-card"><span>🐳</span><span>Docker</span></div>
+      <div class="skill-card"><span>🤖</span><span>LLM APIs</span></div>
+      <div class="skill-card"><span>🔗</span><span>Git & GitHub</span></div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section id="projects">
+    <div class="section-label">// PROJECTS[]</div>
+    <h2>Projects</h2>
+    <div class="projects-grid">
+
+      <div class="project-card">
+        <div class="project-header">
+          <span class="project-num">01</span>
+          <span class="project-status">COMPLETE</span>
+        </div>
+        <h3>Blog API</h3>
+        <p>RESTful API for a blogging platform. Full CRUD, JWT auth, FastAPI and PostgreSQL.</p>
+        <div class="project-tags">
+          <span class="tag">FastAPI</span>
+          <span class="tag">PostgreSQL</span>
+          <span class="tag">JWT</span>
+        </div>
+        <a href="https://github.com/Rojiiiiina" target="_blank" class="btn-small">▶ GitHub</a>
+      </div>
+
+      <div class="project-card">
+        <div class="project-header">
+          <span class="project-num">02</span>
+          <span class="project-status">IN PROGRESS</span>
+        </div>
+        <h3>E-commerce API</h3>
+        <p>Backend for an e-commerce platform — products, cart, orders, and payments.</p>
+        <div class="project-tags">
+          <span class="tag">FastAPI</span>
+          <span class="tag">Docker</span>
+          <span class="tag">Redis</span>
+        </div>
+        <a href="https://github.com/Rojiiiiina" target="_blank" class="btn-small">▶ GitHub</a>
+      </div>
+
+      <div class="project-card featured">
+        <div class="project-header">
+          <span class="project-num">03</span>
+          <span class="project-status special">★ SIGNATURE</span>
+        </div>
+        <h3>Manasakti 🧠</h3>
+        <p class="nepali-sub">मनशक्ति</p>
+        <p>AI life agent delivering personalized motivational content in Nepali & English with mood tracking.</p>
+        <div class="project-tags">
+          <span class="tag">LLM</span>
+          <span class="tag">RAG</span>
+          <span class="tag">FastAPI</span>
+        </div>
+        <a href="https://github.com/Rojiiiiina" target="_blank" class="btn-small">▶ GitHub</a>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact">
+    <div class="section-label">// CONTACT.exe</div>
+    <h2>Say Hello</h2>
+    <p class="contact-sub">Open to opportunities, collabs, or just a chat about space 🌌</p>
+    <div class="contact-links">
+      <a href="mailto:your@email.com" class="btn">✉ Email Me</a>
+      <a href="https://github.com/Rojiiiiina" target="_blank" class="btn-outline">⌥ GitHub</a>
+      <a href="https://linkedin.com/in/yourprofile" target="_blank" class="btn-outline">in LinkedIn</a>
+    </div>
+  </section>
+
+  <footer>
+    <p>✦ hand-coded by Rojina · 2025 ✦</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
